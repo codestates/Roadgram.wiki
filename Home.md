@@ -1,1 +1,7 @@
-Welcome to the im35project16 wiki!
+# 프로젝트 소개
+>>
+## LOGO
+>>
+## About
+>>
+>>
