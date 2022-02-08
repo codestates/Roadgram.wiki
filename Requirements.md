@@ -1,6 +1,6 @@
 # Requirements
 
-## Bare minimun requirements
+## Bare minimum requirements
 - 로그인 기능
     + 회원가입, 회원탈퇴, 비밀번호 찾기
     + 카카오 소셜 로그인
