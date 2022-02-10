@@ -29,29 +29,29 @@
 </details>
 <details>
 <summary>팔로워 목록 모달창</summary>
-<img src=""></img>
+<img src="https://user-images.githubusercontent.com/82630476/153388893-a97be419-840e-4dd4-a30b-2d4180ee9e5e.jpg"></img>
 </details>
 <details>
 <summary>팔로우 목록 모달창</summary>
-<img src=""></img>
+<img src="https://user-images.githubusercontent.com/82630476/153388939-d548afee-792c-4530-95fc-d1d4496fb63e.jpg"></img>
 </details>
 <details>
 <summary>게시글 상세보기 페이지</summary>
-<img src=""></img>
+<img src="https://user-images.githubusercontent.com/82630476/153388984-876504c0-3c00-4b16-a369-a5fe4d60ee36.jpg"></img>
 </details>
 <details>
 <summary>게시글 작성 페이지 - 루트 설정</summary>
-<img src=""></img>
+<img src="https://user-images.githubusercontent.com/82630476/153389030-df2eda95-6c0f-41f2-a18e-d2a6a25bffeb.jpg"></img>
 </details>
 <details>
 <summary>게시글 작성 페이지 - 내용 작성</summary>
-<img src=""></img>
+<img src="https://user-images.githubusercontent.com/82630476/153389091-6107a269-d9ab-467b-bf50-048ec92c0277.jpg"></img>
 </details>
 <details>
 <summary>로그인 페이지</summary>
-<img src=""></img>
+<img src="https://user-images.githubusercontent.com/82630476/153389123-e5895bf3-ce53-4adb-a260-269e163514fe.jpg"></img>
 </details>
 <details>
 <summary>회원가입 페이지</summary>
-<img src=""></img>
+<img src="https://user-images.githubusercontent.com/82630476/153389165-e22c8494-7760-4921-832f-a0a2a7fe2d90.jpg"></img>
 </details>
