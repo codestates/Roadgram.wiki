@@ -5,7 +5,7 @@
 </details>
 <details>
 <summary>메인 페이지</summary>
-<img src="https://user-images.githubusercontent.com/82630476/153388311-7e3285b4-42d4-4d40-b54e-8007489e5b9f.jpg"></img>
+<img src="https://user-images.githubusercontent.com/82630476/153388311-7e3285b4-42d4-4d40-b54e-8007489e5b9f.jpg" width="600" height="600"></img>
 </details>
 <details>
 <summary>로그아웃 모달</summary>
