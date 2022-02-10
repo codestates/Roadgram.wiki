@@ -89,6 +89,5 @@ Feat: Add get data api function
 
 ### Module Ver.
 * node & npm
-  * node:
-  * npm:
-*
+  * node: v16.14.0
+  * npm: v8.3.1
