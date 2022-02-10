@@ -39,7 +39,7 @@
 
 
 
-### 백민기 [![깃허브](https://img.shields.io/badge/GitHub-qwp0905-181717?style=for-the-badge&logo=GitHub&logoColor=181717)](https://github.com/qwp0905)
+### 백민기 [![깃허브](https://img.shields.io/badge/GitHub-alsrlqor1007-181717?style=for-the-badge&logo=GitHub&logoColor=181717)](https://github.com/alsrlqor1007)
 **- Role :** 팀원
 
 **- Position :** Back-End
