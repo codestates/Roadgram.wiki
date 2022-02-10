@@ -25,7 +25,7 @@
 </details>
 <details>
 <summary>상대 마이페이지</summary>
-<img src="https://user-images.githubusercontent.com/82630476/153392180-459cf735-b25b-46a9-8c82-5dd31d152891.jpg width="400" height="500""></img>
+<img src="https://user-images.githubusercontent.com/82630476/153392180-459cf735-b25b-46a9-8c82-5dd31d152891.jpg" width="400" height="500""></img>
 </details>
 <details>
 <summary>팔로워 목록 모달창</summary>
@@ -37,7 +37,7 @@
 </details>
 <details>
 <summary>게시글 상세보기 페이지</summary>
-<img src="https://user-images.githubusercontent.com/82630476/153392191-eda651d8-c7ac-407c-ab92-b83974dceceb.jpg" width="400" height="500"></img>
+<img src="https://user-images.githubusercontent.com/82630476/153392191-eda651d8-c7ac-407c-ab92-b83974dceceb.jpg" width="400" height="400"></img>
 </details>
 <details>
 <summary>게시글 작성 페이지 - 루트 설정</summary>
