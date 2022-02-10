@@ -1,12 +1,13 @@
 # 프로젝트 소개
 
 ## LOGO
-![Free_Sample_By_Wix_복사본-removebg-preview](https://user-images.githubusercontent.com/91672778/153380183-4ea00b38-bede-46dd-88f3-9186361abc25.png)
+![Free_Sample_By_Wix_복사본-removebg-preview](https://user-images.githubusercontent.com/91880235/153423554-dede6f01-78c0-43a7-8527-18fbb69f4929.png)
 
 ## Roadgram 소개
 오늘 하루 여러분이 보고 느낀 것은 무엇이었나요?
 
-남들에게 공유하고 싶은 하루의 발자취를 사진과 글로 공유할 수 있습니다. 🩰
+Roadgram은 남들에게 공유하고 싶은 하루의 발자취를 사진과 글로 공유할 수 있는 소셜 네트워크 서비스(SNS)입니다. 🩰
+
 <br>
 <br>
 <br>
