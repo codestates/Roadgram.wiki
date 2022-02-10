@@ -1,2 +1,3 @@
 # Architecture
-![Roadgram](https://user-images.githubusercontent.com/91672778/153403957-65473c22-adc7-456f-9fb1-4b02ff4740d2.png)
+![Roadgram (1)](https://user-images.githubusercontent.com/91672778/153420498-c6c0ce5c-1cbd-4cd9-9842-4ec13d918f29.png)
+
