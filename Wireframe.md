@@ -37,21 +37,21 @@
 </details>
 <details>
 <summary>게시글 상세보기 페이지</summary>
-<img src=""></img>
+<img src="https://user-images.githubusercontent.com/82630476/153392191-eda651d8-c7ac-407c-ab92-b83974dceceb.jpg"></img>
 </details>
 <details>
 <summary>게시글 작성 페이지 - 루트 설정</summary>
-<img src=""></img>
+<img src="https://user-images.githubusercontent.com/82630476/153392193-e90de47b-3a71-4f7e-bbf3-06677d9f44a5.jpg"></img>
 </details>
 <details>
 <summary>게시글 작성 페이지 - 내용 작성</summary>
-<img src=""></img>
+<img src="https://user-images.githubusercontent.com/82630476/153392194-3549bec6-7ced-465d-9e59-fda7b3781a38.jpg"></img>
 </details>
 <details>
 <summary>로그인 페이지</summary>
-<img src=""></img>
+<img src="https://user-images.githubusercontent.com/82630476/153392197-114c6303-fbaa-48b5-b54c-0ed774818955.jpg"></img>
 </details>
 <details>
 <summary>회원가입 페이지</summary>
-<img src=""></img>
+<img src="https://user-images.githubusercontent.com/82630476/153392151-d73bc8d6-8abf-49ca-8d27-8b3160bf0686.jpg"></img>
 </details>
