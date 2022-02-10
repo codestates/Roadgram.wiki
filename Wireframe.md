@@ -22,7 +22,7 @@
 <details>
 <summary>회원탈퇴 모달</summary>
 <img src="https://user-images.githubusercontent.com/82630476/153386633-168e5346-a359-46a3-8e69-7ab78da01b08.jpg"></img>
-</details
+</details>
 <details>
 <summary>상대 마이페이지</summary>
 <img src="https://user-images.githubusercontent.com/82630476/153386662-491ed948-b287-41c1-81f9-509e4334c493.jpg"></img>
