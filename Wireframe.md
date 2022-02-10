@@ -1,6 +1,7 @@
 # ✏️ <a href="https://miro.com/app/board/uXjVOPeR6Ys=/?invite_link_id=871274989761">Wireframe</a> 바로가기
 <details>
 <summary>랜딩 페이지</summary>
+![Stack (1)](https://user-images.githubusercontent.com/82630476/153319657-12bbc6ad-b0e5-408a-a27a-36447b5f370e.jpg)
 </details>
 <details>
 <summary>메인 페이지</summary>
