@@ -9,11 +9,11 @@
 </details>
 <details>
 <summary>마이페이지</summary>
-<img src="https://user-images.githubusercontent.com/82630476/153322010-a0b1b3a2-4e6e-4111-aa4e-8f3a381eb123.jpg"></img>
+<img src="https://user-images.githubusercontent.com/82630476/153350219-643ffff7-17db-466c-a079-23bca7cc06ed.jpg"></img>
 </details>
 <details>
 <summary>마이페이지 - 프로필 수정</summary>
-<img src="https://user-images.githubusercontent.com/82630476/153322185-f1ac8458-f958-4d7b-940b-c292c89d7e9c.jpg"></img>
+<img src="https://user-images.githubusercontent.com/82630476/153350281-83b715e1-2827-45f9-a5e8-8bd3db4296ee.jpg"></img>
 </details>
 <details>
 <summary>상대 마이페이지</summary>
@@ -21,15 +21,15 @@
 </details>
 <details>
 <summary>팔로워 목록 모달창</summary>
-<img src=""></img>
+<img src="https://user-images.githubusercontent.com/82630476/153350362-4162049c-3c81-4043-a96f-6becde1dac34.jpg"></img>
 </details>
 <details>
 <summary>팔로우 목록 모달창</summary>
-<img src=""></img>
+<img src="https://user-images.githubusercontent.com/82630476/153350401-f8a2f06c-0953-419f-9407-89c7dcbea27c.jpg"></img>
 </details>
 <details>
 <summary>게시글 세부사항 페이지</summary>
-<img src="https://user-images.githubusercontent.com/82630476/153322280-28b19a94-3f3a-4203-84b4-f2403b61e784.jpg"></img>
+<img src="https://user-images.githubusercontent.com/82630476/153350433-1822a48b-23b8-45e3-9bfd-d3a490ee5a4a.jpg"></img>
 </details>
 <details>
 <summary>게시글 작성 페이지 - 루트 설정</summary>
@@ -41,7 +41,7 @@
 </details>
 <details>
 <summary>로그인 페이지</summary>
-<img src="https://user-images.githubusercontent.com/82630476/153322506-4d62f996-d6f3-401f-b5cb-e338042743f3.jpg"></img>
+<img src="https://user-images.githubusercontent.com/82630476/153350481-447a99a5-bfba-4459-9bc1-6c852066677c.jpg"></img>
 </details>
 <details>
 <summary>회원가입 페이지</summary>
