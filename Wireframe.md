@@ -13,7 +13,7 @@
 </details>
 <details>
 <summary>마이페이지</summary>
-<img src="https://user-images.githubusercontent.com/82630476/153392175-ae70968b-b71d-4192-abcf-051e92d8d2b4.jpg" width="400" height="500"></img>
+<img src="https://user-images.githubusercontent.com/82630476/153392175-ae70968b-b71d-4192-abcf-051e92d8d2b4.jpg" width="400" height="400"></img>
 </details>
 <details>
 <summary>프로필 수정 페이지</summary>
