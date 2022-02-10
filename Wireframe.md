@@ -9,11 +9,11 @@
 </details>
 <details>
 <summary>로그아웃 모달</summary>
-<img src="https://user-images.githubusercontent.com/82630476/153392171-8db380be-937d-4b52-a305-d84fa0b5c466.jpg"></img>
+<img src="https://user-images.githubusercontent.com/82630476/153392171-8db380be-937d-4b52-a305-d84fa0b5c466.jpg" width="400" height="600"></img>
 </details>
 <details>
 <summary>마이페이지</summary>
-<img src="https://user-images.githubusercontent.com/82630476/153392175-ae70968b-b71d-4192-abcf-051e92d8d2b4.jpg"></img>
+<img src="https://user-images.githubusercontent.com/82630476/153392175-ae70968b-b71d-4192-abcf-051e92d8d2b4.jpg" width="400" height="500"></img>
 </details>
 <details>
 <summary>프로필 수정 페이지</summary>
