@@ -9,7 +9,7 @@
 </details>
 <details>
 <summary>마이페이지</summary>
-<img src="https://user-images.githubusercontent.com/82630476/153350219-643ffff7-17db-466c-a079-23bca7cc06ed.jpg"></img>
+<img src="https://user-images.githubusercontent.com/82630476/153351089-b2c6c18f-e267-4674-a83c-c80ffb1fcf8e.jpg"></img>
 </details>
 <details>
 <summary>마이페이지 - 프로필 수정</summary>
