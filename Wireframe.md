@@ -1,4 +1,4 @@
-# ✏️ <a href="https://miro.com/app/board/uXjVOPeR6Ys=/?invite_link_id=674700264282">Wireframe</a> 바로가기
+# ✏️ <a href="https://miro.com/app/board/uXjVOPeR6Ys=/?invite_link_id=674700264282" width="700" height="2000">Wireframe</a> 바로가기
 <details>
 <summary>랜딩 페이지</summary>
 <img src="https://user-images.githubusercontent.com/82630476/153388261-aa02f676-f8c2-4928-bcb1-285025f75790.jpg"></img>
