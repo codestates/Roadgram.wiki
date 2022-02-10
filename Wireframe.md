@@ -41,7 +41,7 @@
 </details>
 <details>
 <summary>게시글 작성 페이지 - 루트 설정</summary>
-<img src="https://user-images.githubusercontent.com/82630476/153392193-e90de47b-3a71-4f7e-bbf3-06677d9f44a5.jpg" width="400" height="500"></img>
+<img src="https://user-images.githubusercontent.com/82630476/153392193-e90de47b-3a71-4f7e-bbf3-06677d9f44a5.jpg" width="400" height="400"></img>
 </details>
 <details>
 <summary>게시글 작성 페이지 - 내용 작성</summary>
