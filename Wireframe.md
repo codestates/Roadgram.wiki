@@ -49,9 +49,9 @@
 </details>
 <details>
 <summary>로그인 페이지</summary>
-<img src="https://user-images.githubusercontent.com/82630476/153392197-114c6303-fbaa-48b5-b54c-0ed774818955.jpg" width="400" height="500"></img>
+<img src="https://user-images.githubusercontent.com/82630476/153392197-114c6303-fbaa-48b5-b54c-0ed774818955.jpg" width="400" height="300"></img>
 </details>
 <details>
 <summary>회원가입 페이지</summary>
-<img src="https://user-images.githubusercontent.com/82630476/153392151-d73bc8d6-8abf-49ca-8d27-8b3160bf0686.jpg" width="400" height="500"></img>
+<img src="https://user-images.githubusercontent.com/82630476/153392151-d73bc8d6-8abf-49ca-8d27-8b3160bf0686.jpg" width="400" height="300"></img>
 </details>
