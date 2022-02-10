@@ -1,7 +1,7 @@
 # Worklog
 
 
-### 정권진 [![깃허브](https://img.shields.io/badge/GitHub-qwp0905-181717?style=for-the-badge&logo=GitHub&logoColor=181717)](https://github.com/qwp0905)
+### 정권진 [![깃허브](https://img.shields.io/badge/GitHub-pjb642-181717?style=for-the-badge&logo=GitHub&logoColor=181717)](https://github.com/pjb642)
 **- Role :** 팀장
 
 **- Position :** Back-End
