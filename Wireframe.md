@@ -17,11 +17,11 @@
 </details>
 <details>
 <summary>프로필 수정 페이지</summary>
-<img src="https://user-images.githubusercontent.com/82630476/153392177-73754f59-eead-4adc-9a2a-01a580d2f762.jpg" width="400" height="500"></img>
+<img src="https://user-images.githubusercontent.com/82630476/153392177-73754f59-eead-4adc-9a2a-01a580d2f762.jpg" width="400" height="400"></img>
 </details>
 <details>
 <summary>회원탈퇴 모달</summary>
-<img src="https://user-images.githubusercontent.com/82630476/153392178-303c3d0e-b148-408c-b288-1d813bc15914.jpg" width="400" height="500"></img>
+<img src="https://user-images.githubusercontent.com/82630476/153392178-303c3d0e-b148-408c-b288-1d813bc15914.jpg" width="400" height="400"></img>
 </details>
 <details>
 <summary>상대 마이페이지</summary>
