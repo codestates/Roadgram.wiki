@@ -20,6 +20,14 @@
 <img src="https://user-images.githubusercontent.com/82630476/153322236-1257dae5-7e3a-4197-976d-5ba9da9e4822.jpg"></img>
 </details>
 <details>
+<summary>팔로워 목록 모달창</summary>
+<img src=""></img>
+</details>
+<details>
+<summary>팔로우 목록 모달창</summary>
+<img src=""></img>
+</details>
+<details>
 <summary>게시글 세부사항 페이지</summary>
 <img src="https://user-images.githubusercontent.com/82630476/153322280-28b19a94-3f3a-4203-84b4-f2403b61e784.jpg"></img>
 </details>
