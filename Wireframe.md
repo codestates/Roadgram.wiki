@@ -49,7 +49,7 @@
 </details>
 <details>
 <summary>로그인 페이지</summary>
-<img src="https://user-images.githubusercontent.com/82630476/153392197-114c6303-fbaa-48b5-b54c-0ed774818955.jpg" width="400" height="300"></img>
+<img src="https://user-images.githubusercontent.com/82630476/153393698-ec2b14f2-29c9-49be-93a5-40b224e426ef.jpg" width="400" height="300"></img>
 </details>
 <details>
 <summary>회원가입 페이지</summary>
