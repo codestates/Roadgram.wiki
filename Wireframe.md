@@ -1,4 +1,4 @@
-# Wireframe
+# ✏️ Wireframe 바로가기
 <details>
 <summary>랜딩 페이지</summary>
 </details>
