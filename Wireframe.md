@@ -1,1 +1,31 @@
 # Wireframe
+<details>
+<summary>랜딩 페이지</summary>
+</details>
+<details>
+<summary>메인 페이지</summary>
+</details>
+<details>
+<summary>마이페이지</summary>
+</details>
+<details>
+<summary>마이페이지 - 프로필 수정</summary>
+</details>
+<details>
+<summary>상대 마이페이지</summary>
+</details>
+<details>
+<summary>게시글 세부사항 페이지</summary>
+</details>
+<details>
+<summary>게시글 작성 페이지 - 루트 설정</summary>
+</details>
+<details>
+<summary>게시글 작성 페이지 - 내용 작성</summary>
+</details>
+<details>
+<summary>로그인 페이지</summary>
+</details>
+<details>
+<summary>회원가입 페이지</summary>
+</details>
