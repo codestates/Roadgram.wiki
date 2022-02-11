@@ -29,11 +29,11 @@
 </details>
 <details>
 <summary>팔로워 목록 모달창</summary>
-<img src="https://user-images.githubusercontent.com/82630476/153392186-5e38ea2d-6f5b-426e-a21b-b7cd1d495eb7.jpg" width="400" height="400"></img>
+<img src="https://user-images.githubusercontent.com/82630476/153518485-3ff565dd-6792-42fb-bc1a-fbe6a97e889f.jpg" width="400" height="400"></img>
 </details>
 <details>
 <summary>팔로우 목록 모달창</summary>
-<img src="https://user-images.githubusercontent.com/82630476/153392190-5ebbd106-d572-46d6-900e-b300179ac8a0.jpg" width="400" height="400"></img>
+<img src="https://user-images.githubusercontent.com/82630476/153518492-72b1ab59-d183-4292-a880-4e7701f335fe.jpg" width="400" height="400"></img>
 </details>
 <details>
 <summary>게시글 상세보기 페이지</summary>
