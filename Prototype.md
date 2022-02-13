@@ -1,4 +1,4 @@
-# ✏️ <a href="https://miro.com/app/board/uXjVOOfw8-8=/?invite_link_id=706460567477">Prototype</a> 바로가기
+# ✏️ <a href="https://www.figma.com/file/873hmDNxyXrmIwTwZ4nbq2/Prototype?node-id=0%3A1">Prototype</a> 바로가기
 
 <details>
 <summary>랜딩 페이지</summary>
