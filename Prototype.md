@@ -10,7 +10,7 @@
 </details>
 <details>
 <summary>로그아웃 모달</summary>
-<img src="https://user-images.githubusercontent.com/82630476/153759824-bf740d91-5ae4-4387-a1f9-ee65a5215d99.jpg)" width="400" height="600"></img>
+<img src="https://user-images.githubusercontent.com/82630476/153759824-bf740d91-5ae4-4387-a1f9-ee65a5215d99.jpg" width="600" height="400"></img>
 </details>
 <details>
 <summary>마이페이지</summary>
