@@ -54,9 +54,9 @@
 </details>
 <details>
 <summary>비밀번호 찾기 모달 - 3(비밀번호 재설정)</summary>
-<img src="https://user-images.githubusercontent.com/82630476/153762185-efd82b5e-4cff-4273-862d-6cb6546769e2.jpg" width="700" height="500"></img>
+<img src="https://user-images.githubusercontent.com/82630476/153762185-efd82b5e-4cff-4273-862d-6cb6546769e2.jpg" width="700" height="450"></img>
 </details>
 <details>
 <summary>회원가입 페이지</summary>
-<img src="https://user-images.githubusercontent.com/82630476/153759922-e83e62f7-6160-454f-80bd-7f3ce8e09036.jpg" width="700" height="500"></img>
+<img src="https://user-images.githubusercontent.com/82630476/153759922-e83e62f7-6160-454f-80bd-7f3ce8e09036.jpg" width="700" height="450"></img>
 </details>
