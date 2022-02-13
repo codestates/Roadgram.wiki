@@ -2,11 +2,11 @@
 
 <details>
 <summary>랜딩 페이지</summary>
-<img src="https://user-images.githubusercontent.com/82630476/153759459-e4dbdecf-ef73-4a2c-bfe6-88f147078e0d.jpg" width="300" height="700"></img>
+<img src="https://user-images.githubusercontent.com/82630476/153759459-e4dbdecf-ef73-4a2c-bfe6-88f147078e0d.jpg" width="400" height="800"></img>
 </details>
 <details>
 <summary>메인 페이지</summary>
-<img src="https://user-images.githubusercontent.com/82630476/153759815-5bcaef4e-b8a1-4dae-9308-c6ad883dace8.jpg" width="400" height="400"></img>
+<img src="https://user-images.githubusercontent.com/82630476/153759815-5bcaef4e-b8a1-4dae-9308-c6ad883dace8.jpg" width="400" height="250"></img>
 </details>
 <details>
 <summary>로그아웃 모달</summary>
