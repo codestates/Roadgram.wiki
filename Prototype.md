@@ -25,10 +25,6 @@
 <img src="https://user-images.githubusercontent.com/82630476/153762177-ff536d04-8745-4db1-b0c4-75de46243a30.jpg" width="700" height="500"></img>
 </details>
 <details>
-<summary>상대 마이페이지</summary>
-<img src="" width="700" height="500"></img>
-</details>
-<details>
 <summary>팔로워 목록 모달창</summary>
 <img src="https://user-images.githubusercontent.com/82630476/153759871-fcff4173-6bb4-401e-9d07-04f8e394daef.jpg" width="700" height="500"></img>
 </details>
