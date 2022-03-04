@@ -57,7 +57,7 @@ Feat: Add get data api function
 |:-:|:-:|:-:|
 |main|main|배포 브랜치(production)|
 |dev|dev|production 전 기본 개발 브랜치|
-|feature|feature/issue No.-기능명|dev에 병합(PR)|
+|feature|feature/issue No.-기능명|upstream dev에 병합(PR)|
 |hotfix|hotfix/issue No.|main에 병합|
 
 ![](https://user-images.githubusercontent.com/61301574/131607944-412f6d1e-b851-4d0a-9e2b-2eff09bc9e5e.jpeg)
