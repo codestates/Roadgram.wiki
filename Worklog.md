@@ -78,16 +78,29 @@
 ### 한주형 [![깃허브](https://img.shields.io/badge/GitHub-Mr.Hanbean-181717?style=for-the-badge&logo=GitHub&logoColor=181717)](https://github.com/Mr-Hanbean)
 **- Role :** 팀원
 
-**- Position :** Full-stack
+**- Position :** Full-stack (Back-end -> Front-end)
 
-**- Stack :** `Node.js` 
+**- Stack :**
+- Back-end: `Node.js` `Typescript` `NestJS` `TypeORM` `axios` `MySQL` 
+- Front-end: `Typescript` `React` `Scss` `Redux-toolkit`
 
 **- Works :**
 <details>
 <summary>💻 Contribution</summary>
 <div markdown="1">
 <ul>
-<li>123123123</li>
+<li>Back-end</li>
+
+- 게시물 등록 / 수정 / 삭제 기능 API 구현 
+- 태그 검색 기능 API 구현
+- 유저정보(마이페이지) 조회 기능 API 구현
+
+<li>Frot-end</li>
+
+- 회원가입 페이지 유효성 검사 및 기능 구현
+- 일반 로그인 및 카카오 로그인(Oauth 2.0) 기능 구현
+- 게시물 등록 / 수정 페이지 유효성 검사 및 기능 구현
+
 </ul>
 </div>
 </details>
