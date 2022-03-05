@@ -7,8 +7,8 @@
 **- Position :** Full-stack
 
 **- Stack :**
-- Back-end: `Node.js`, `Typescript`, `NestJS`, `TypeORM`, `bcrypt`, `axios`, `MySQL`, `JWT`
-- Front-end: `Typescript`, `React`, `Scss`, `Redux-toolkit`
+- Back-end: `Node.js` `Typescript` `NestJS` `TypeORM` `bcrypt` `axios` `MySQL` `JWT`
+- Front-end: `Typescript` `React` `Scss` `Redux-toolkit`
 
 **- Works :**
 <details>
