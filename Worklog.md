@@ -62,7 +62,9 @@
 
 **- Position :** Full-stack
 
-**- Stack :** `Node.js` 
+**- Stack :**
+- Back-end: `Node.js` `Typescript` `NestJS` `TypeORM` `axios` `MySQL`
+- Front-end: `Typescript` `React` `Scss` `Redux-toolkit`
 
 **- Works :**
 <details>
