@@ -91,3 +91,5 @@ Feat: Add get data api function
 * node & npm
   * node: v16.14.0
   * npm: v8.3.1
+  * React: v17.0.2
+  * NestJS: v8.0.0
