@@ -43,14 +43,41 @@
 
 **- Position :** Front-End
 
-**- Stack :** `Node.js` 
+**- Stack :** `Typescript` `React` `React-Router-dom` `Axios` `Redux(Redux Toolkit)` `Redux-persist`
+`KaKaoMap API` `SASS`
 
 **- Works :**
 <details>
 <summary>💻 Contribution</summary>
 <div markdown="1">
 <ul>
-<li>123123123</li>
+<li>Front-end</li>
+
+- UI 디자인(Figma) 구성 &  프로토타입 작성
+- Client 프로젝트 생성
+    - Typescript, React, Redux 프로젝트 생성
+    - 필요 라이브러리 설치
+    - 폴더 및 파일트리 구성
+    - Eslint, Prettier 설정
+- AWS HTTPS 클라이언트 배포
+    - S3 정적 웹사이트 배포
+    - Route53 도메인 관리 및 구입
+    - CloudFront 정적 콘텐츠를 더 빠르게 제공
+    - ACM 인증서 관리
+- SettingRoutePage
+    - Kakao Map API를 활용해 지도, Marker, InfoWindow, CustomOverlay, Polyline 생성
+    - Kakao Map 키워드 검색 기능 구현
+    - 검색결과를 지도상에 표시하기 & 검색결과 리스트 생성
+    - 지정한 장소 지도상에 경로 생성
+    - 페이지 반응형 구현
+- ArticleDetailsPage
+    - 경로보기 기능 구현 (Map 컴포넌트)
+    - 사진보기 이미지 슬라이더 기능 구현 (Media 컴포넌트)
+- LandingPage
+    - 페이지 구성 및 반응형 구현
+- MainPage
+    - 게시물 불러오기 기능 및 반응형 구현
+- Navigator, Footer 컴포넌트 기능 구현
 </ul>
 </div>
 </details>
@@ -71,7 +98,26 @@
 <summary>💻 Contribution</summary>
 <div markdown="1">
 <ul>
-<li>123123123</li>
+<li>Front-end</li>
+
+- 서비스 체험하기 구현
+    - 회원/비회원에 따른 작성 프로세스 및 미리보기로 제한
+- 게시물 상세 조회 페이지 기능 구현
+    - 게시물 삭제 및 수정
+    - 댓글 작성 및 삭제
+    - 게시물 좋아요 추가
+    - 태그 검색 이동
+    - 게시물 및 댓글 작성자 프로필 이동
+- 게시물 상세 조회 페이지 CSS 및 반응형 웹 구현
+- 팔로잉&팔로워 목록 및 회원탈퇴 모달 구현
+
+<li>Back-end</li>
+
+- API 기획
+- DB Schema 설계
+- 댓글 조회(무한스크롤) / 작성 / 수정 / 삭제 API 개발
+- 게시물 좋아요 및 취소 API 개발
+- 다른 사용자 팔로우 및 언팔로우 API 개발
 </ul>
 </div>
 </details>
