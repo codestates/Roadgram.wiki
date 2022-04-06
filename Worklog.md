@@ -7,8 +7,8 @@
 **- Position :** Full-stack
 
 **- Stack :**
-- Back-end: `Node.js` `Typescript` `NestJS` `TypeORM` `bcrypt` `axios` `MySQL` `JWT`
-- Front-end: `Typescript` `React` `Scss` `Redux-toolkit`
+- Back-end: `Node.js` `Typescript` `NestJS` `TypeORM` `bcrypt` `axios` `MySQL` `JWT` `Jest`
+- Front-end: `Typescript` `React` `SASS` `Redux-toolkit`
 
 **- Works :**
 <details>
@@ -90,8 +90,8 @@
 **- Position :** Full-stack
 
 **- Stack :**
-- Back-end: `Node.js` `Typescript` `NestJS` `TypeORM` `axios` `MySQL`
-- Front-end: `Typescript` `React` `Scss` `Redux-toolkit`
+- Back-end: `Node.js` `Typescript` `NestJS` `TypeORM` `axios` `MySQL` `Jest`
+- Front-end: `Typescript` `React` `SASS` `Redux-toolkit`
 
 **- Works :**
 <details>
@@ -123,14 +123,14 @@
 </details>
 
 
-### 한주형 [![깃허브](https://img.shields.io/badge/GitHub-Mr.Hanbean-181717?style=for-the-badge&logo=GitHub&logoColor=181717)](https://github.com/Mr-Hanbean)
+### 한주형 [![깃허브](https://img.shields.io/badge/GitHub-Jureamer-181717?style=for-the-badge&logo=GitHub&logoColor=181717)](https://github.com/Jureamer)
 **- Role :** 팀원
 
 **- Position :** Full-stack (Back-end -> Front-end)
 
 **- Stack :**
-- Back-end: `Node.js` `Typescript` `NestJS` `TypeORM` `axios` `MySQL` 
-- Front-end: `Typescript` `React` `Scss` `Redux-toolkit`
+- Back-end: `Node.js` `Typescript` `NestJS` `TypeORM` `axios` `MySQL` `Jest`
+- Front-end: `Typescript` `React` `SASS` `Redux-toolkit`
 
 **- Works :**
 <details>
