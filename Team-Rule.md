@@ -68,7 +68,7 @@ Update main page CSS
 ### Issue Card
 * Issue 제목
 ```
-[title] 내용(Dev-Log라면 날짜도 함께 명시)
+[Issue Type] 내용(Dev-Log라면 날짜도 함께 명시)
 ```
 * Issue card 본문은 등록된 Template 이용
 
